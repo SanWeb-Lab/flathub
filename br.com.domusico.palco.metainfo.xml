@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>br.com.domusico.palco</id>
+  <name>doMúsico Palco</name>
+  <summary>Seu computador vira instrumento</summary>
+  <developer id="br.com.sanweb">
+    <name>SanWeb</name>
+  </developer>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-proprietary</project_license>
+  <launchable type="desktop-id">br.com.domusico.palco.desktop</launchable>
+  <url type="homepage">https://domusico.com.br/</url>
+  <url type="help">https://domusico.com.br/termos#contato</url>
+  <url type="contact">https://domusico.com.br/termos#contato</url>
+  <description>
+    <p>O doMúsico Palco transforma o seu computador em instrumento para tocar ao vivo.</p>
+    <p>P Teclado com vários sons e teclado MIDI. P Guitarra e P Baixo com pedaleira. P Bateria com pads para tocar na hora. P Voz com mesa de voz para o cantor.</p>
+    <p>Ligue na mesa de som da igreja e toque. Use o Ao vivo para seguir o repertório.</p>
+    <p>Sua conta é a mesma nos apps doMúsico.</p>
+  </description>
+  <categories>
+    <category>Music</category>
+  </categories>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://domusico.com.br/baixar/linux/img/palco_01.png</image>
+    </screenshot>
+    <screenshot>
+      <image>https://domusico.com.br/baixar/linux/img/palco_02.png</image>
+    </screenshot>
+    <screenshot>
+      <image>https://domusico.com.br/baixar/linux/img/palco_03.png</image>
+    </screenshot>
+    <screenshot>
+      <image>https://domusico.com.br/baixar/linux/img/palco_04.png</image>
+    </screenshot>
+  </screenshots>
+  <branding>
+    <color type="primary" scheme_preference="light">#f5e9d6</color>
+    <color type="primary" scheme_preference="dark">#1b1410</color>
+  </branding>
+  <content_rating type="oars-1.1">
+    <content_attribute id="social-info">mild</content_attribute>
+    <content_attribute id="money-purchasing">mild</content_attribute>
+  </content_rating>
+  <requires>
+    <display_length compare="ge">768</display_length>
+  </requires>
+  <releases>
+    <release version="1.1.1" date="2026-12-25"/>
+  </releases>
+</component>
