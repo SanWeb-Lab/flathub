@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>br.com.dopregador.app</id>
+  <name>doPregador</name>
+  <summary>Prepare a pregação da sua igreja</summary>
+  <developer id="br.com.sanweb">
+    <name>SanWeb</name>
+  </developer>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-proprietary</project_license>
+  <launchable type="desktop-id">br.com.dopregador.app.desktop</launchable>
+  <url type="homepage">https://dopregador.com.br/</url>
+  <url type="help">https://dopregador.com.br/termos#contato</url>
+  <url type="contact">https://dopregador.com.br/termos#contato</url>
+  <description>
+    <p>O doPregador ajuda você a preparar e pregar a Palavra, do jeito da sua igreja.</p>
+    <p>Comece escolhendo a sua igreja, e o app fala e ensina do jeito dela. Estude o texto com a Bíblia, o estudo histórico e a concordância. Monte o sermão no editor, com ilustrações e notas, e pregue com o modo púlpito, que mostra letra grande e o tempo.</p>
+    <p>O Polo acompanha você no estudo. Ele ajuda a pensar, mas não escreve o sermão por você.</p>
+  </description>
+  <categories>
+    <category>Education</category>
+  </categories>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://dopregador.com.br/baixar/linux/img/pregador_01.png</image>
+    </screenshot>
+    <screenshot>
+      <image>https://dopregador.com.br/baixar/linux/img/pregador_02.png</image>
+    </screenshot>
+    <screenshot>
+      <image>https://dopregador.com.br/baixar/linux/img/pregador_03.png</image>
+    </screenshot>
+    <screenshot>
+      <image>https://dopregador.com.br/baixar/linux/img/pregador_04.png</image>
+    </screenshot>
+    <screenshot>
+      <image>https://dopregador.com.br/baixar/linux/img/pregador_05.png</image>
+    </screenshot>
+    <screenshot>
+      <image>https://dopregador.com.br/baixar/linux/img/pregador_06.png</image>
+    </screenshot>
+  </screenshots>
+  <branding>
+    <color type="primary" scheme_preference="light">#f5e9d6</color>
+    <color type="primary" scheme_preference="dark">#1b1410</color>
+  </branding>
+  <content_rating type="oars-1.1">
+    <content_attribute id="social-info">mild</content_attribute>
+    <content_attribute id="money-purchasing">mild</content_attribute>
+  </content_rating>
+  <requires>
+    <display_length compare="ge">768</display_length>
+  </requires>
+  <releases>
+    <release version="1.1.1" date="2026-12-25"/>
+  </releases>
+</component>
