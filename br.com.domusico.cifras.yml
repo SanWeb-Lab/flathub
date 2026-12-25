@@ -1,0 +1,34 @@
+id: br.com.domusico.cifras
+runtime: org.gnome.Platform
+runtime-version: '51'
+sdk: org.gnome.Sdk
+command: domusico-cifras
+finish-args:
+  - --share=network
+  - --share=ipc
+  - --socket=wayland
+  - --socket=fallback-x11
+  - --socket=pulseaudio
+  - --device=dri
+modules:
+  - name: domusico-cifras
+    buildsystem: simple
+    sources:
+      - type: file
+        url: https://domusico.com.br/baixar/linux/Musico-Cifras_1.1.1_amd64.deb
+        sha256: 047b1a56c784054b406b6d85e3f848ca6fe5fa9da881b16c5c4f45933522b656
+        dest-filename: app.deb
+        only-arches: [x86_64]
+      - type: file
+        path: br.com.domusico.cifras.metainfo.xml
+    build-commands:
+      - ar x app.deb
+      - tar -xf data.tar.gz
+      - cp -a usr/bin usr/lib /app/
+      - install -Dm644 br.com.domusico.cifras.metainfo.xml /app/share/metainfo/br.com.domusico.cifras.metainfo.xml
+      - |
+        for d in usr/share/icons/hicolor/*/apps; do
+          install -Dm644 "$d/domusico-cifras.png" "/app/share/icons/hicolor/${d#usr/share/icons/hicolor/}/br.com.domusico.cifras.png"
+        done
+      - install -Dm644 usr/share/applications/*.desktop /app/share/applications/br.com.domusico.cifras.desktop
+      - desktop-file-edit --set-icon=br.com.domusico.cifras --set-key=Exec --set-value=domusico-cifras /app/share/applications/br.com.domusico.cifras.desktop

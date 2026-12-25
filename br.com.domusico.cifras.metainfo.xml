@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>br.com.domusico.cifras</id>
+  <name>doMúsico Cifras</name>
+  <summary>Cifras no seu tom, na hora de tocar</summary>
+  <developer id="br.com.sanweb">
+    <name>SanWeb</name>
+  </developer>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-proprietary</project_license>
+  <launchable type="desktop-id">br.com.domusico.cifras.desktop</launchable>
+  <url type="homepage">https://domusico.com.br/</url>
+  <url type="help">https://domusico.com.br/termos#contato</url>
+  <url type="contact">https://domusico.com.br/termos#contato</url>
+  <description>
+    <p>O doMúsico Cifras é o lugar das suas cifras. Ele foi feito para quem toca na igreja, na banda ou em casa.</p>
+    <p>Abra a cifra e troque o tom com um toque. Se precisar, ponha o capotraste. Os acordes aparecem desenhados no violão e no piano, e são 936 acordes no dicionário.</p>
+    <p>Traga a cifra por um link ou cole o texto, e ele organiza sozinho. Se preferir, escreva do zero no editor.</p>
+    <p>Monte o repertório do culto ou do show. Na hora, use o Ao vivo, que mostra a tela limpa e grande para o palco e passa de uma música para a outra sem parar.</p>
+    <p>Tem também:</p>
+    <ul>
+      <li>Pega Tom: você canta um trecho e ele mostra o tom da sua voz.</li>
+      <li>Afinador de violão e guitarra.</li>
+      <li>Roda dos tons, campo harmônico e escalas, para entender a música.</li>
+      <li>Escola do Músico, um curso do começo à harmonia.</li>
+      <li>Imprimir e salvar em PDF para a banda.</li>
+      <li>Funciona sem internet depois de aberto.</li>
+    </ul>
+    <p>Sua conta é a mesma nos apps doMúsico: entrou em um, está em todos.</p>
+  </description>
+  <categories>
+    <category>Music</category>
+  </categories>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://domusico.com.br/baixar/linux/img/cifras_01.png</image>
+    </screenshot>
+    <screenshot>
+      <image>https://domusico.com.br/baixar/linux/img/cifras_02.png</image>
+    </screenshot>
+    <screenshot>
+      <image>https://domusico.com.br/baixar/linux/img/cifras_03.png</image>
+    </screenshot>
+    <screenshot>
+      <image>https://domusico.com.br/baixar/linux/img/cifras_04.png</image>
+    </screenshot>
+    <screenshot>
+      <image>https://domusico.com.br/baixar/linux/img/cifras_05.png</image>
+    </screenshot>
+  </screenshots>
+  <branding>
+    <color type="primary" scheme_preference="light">#f5e9d6</color>
+    <color type="primary" scheme_preference="dark">#1b1410</color>
+  </branding>
+  <content_rating type="oars-1.1">
+    <content_attribute id="social-info">mild</content_attribute>
+    <content_attribute id="money-purchasing">mild</content_attribute>
+  </content_rating>
+  <requires>
+    <display_length compare="ge">768</display_length>
+  </requires>
+  <releases>
+    <release version="1.1.1" date="2026-12-25"/>
+  </releases>
+</component>
