@@ -1,0 +1,34 @@
+id: br.com.domusico.studio
+runtime: org.gnome.Platform
+runtime-version: '51'
+sdk: org.gnome.Sdk
+command: domusico-studio
+finish-args:
+  - --share=network
+  - --share=ipc
+  - --socket=wayland
+  - --socket=fallback-x11
+  - --socket=pulseaudio
+  - --device=dri
+modules:
+  - name: domusico-studio
+    buildsystem: simple
+    sources:
+      - type: file
+        url: https://domusico.com.br/baixar/linux/Musico-Studio_1.1.1_amd64.deb
+        sha256: 47a2c70e46f079477dc11ec926a2bcf11bc1a8fb6cb38ddb0fc56ddf713ac6da
+        dest-filename: app.deb
+        only-arches: [x86_64]
+      - type: file
+        path: br.com.domusico.studio.metainfo.xml
+    build-commands:
+      - ar x app.deb
+      - tar -xf data.tar.gz
+      - cp -a usr/bin usr/lib /app/
+      - install -Dm644 br.com.domusico.studio.metainfo.xml /app/share/metainfo/br.com.domusico.studio.metainfo.xml
+      - |
+        for d in usr/share/icons/hicolor/*/apps; do
+          install -Dm644 "$d/domusico-studio.png" "/app/share/icons/hicolor/${d#usr/share/icons/hicolor/}/br.com.domusico.studio.png"
+        done
+      - install -Dm644 usr/share/applications/*.desktop /app/share/applications/br.com.domusico.studio.desktop
+      - desktop-file-edit --set-icon=br.com.domusico.studio --set-key=Exec --set-value=domusico-studio /app/share/applications/br.com.domusico.studio.desktop

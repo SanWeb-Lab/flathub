@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>br.com.domusico.studio</id>
+  <name>doMúsico Studio</name>
+  <summary>Grave, ensaie e mexa no áudio</summary>
+  <developer id="br.com.sanweb">
+    <name>SanWeb</name>
+  </developer>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-proprietary</project_license>
+  <launchable type="desktop-id">br.com.domusico.studio.desktop</launchable>
+  <url type="homepage">https://domusico.com.br/</url>
+  <url type="help">https://domusico.com.br/termos#contato</url>
+  <url type="contact">https://domusico.com.br/termos#contato</url>
+  <description>
+    <p>O doMúsico Studio é um estúdio no seu computador.</p>
+    <p>Grave em várias pistas, ajuste volume e efeitos de cada uma e mixe a música. Tire a voz de uma música para ter o playback. Mude o tom e o andamento do áudio para ficar do jeito da sua voz ou da sua banda.</p>
+    <p>Monte um kit de ensaio com as pistas separadas para cada músico estudar a sua parte.</p>
+    <p>Sua conta é a mesma nos apps doMúsico.</p>
+  </description>
+  <categories>
+    <category>Music</category>
+  </categories>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://domusico.com.br/baixar/linux/img/studio_01.png</image>
+    </screenshot>
+    <screenshot>
+      <image>https://domusico.com.br/baixar/linux/img/studio_02.png</image>
+    </screenshot>
+    <screenshot>
+      <image>https://domusico.com.br/baixar/linux/img/studio_03.png</image>
+    </screenshot>
+    <screenshot>
+      <image>https://domusico.com.br/baixar/linux/img/studio_04.png</image>
+    </screenshot>
+    <screenshot>
+      <image>https://domusico.com.br/baixar/linux/img/studio_05.png</image>
+    </screenshot>
+  </screenshots>
+  <branding>
+    <color type="primary" scheme_preference="light">#f5e9d6</color>
+    <color type="primary" scheme_preference="dark">#1b1410</color>
+  </branding>
+  <content_rating type="oars-1.1">
+    <content_attribute id="social-info">mild</content_attribute>
+    <content_attribute id="money-purchasing">mild</content_attribute>
+  </content_rating>
+  <requires>
+    <display_length compare="ge">768</display_length>
+  </requires>
+  <releases>
+    <release version="1.1.1" date="2026-12-25"/>
+  </releases>
+</component>
